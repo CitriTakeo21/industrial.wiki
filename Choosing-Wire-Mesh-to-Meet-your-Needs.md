@@ -1,5 +1,4 @@
-
-![](https://www.google.com/imgres?imgurl=https://www.bankerwire.com/sites/default/files/styles/sidebar_thumb_700x/public/featured-content/indprodshear2_0.jpg?itok%3D2X8gcjSx&imgrefurl=https://www.bankerwire.com/industrial&h=400&w=600&tbnid=1FrpB55yoWADTM:&tbnh=183&tbnw=275&usg=__8S6n20PrcNw3bdFmDNrNO2JXoOc%3D&vet=1&docid=4HFGJJhEQu59_M)
+![](https://www.bankerwire.com/sites/default/files/styles/sidebar_thumb_700x/public/featured-content/indprodshear2_0.jpg?itok=2X8gcjSx)
 
 The wire mesh is a versatile product, used industrially in construction of architecture, enclosures, retention of rocks and walls, and maintenance of bridges and highways, among other things. Wire mesh is extremely useful in farming and gardening, and for all agricultural uses with livestock and agriculture. Wire mesh helps us to build, restrain, retain, and endless other things. Since wire mesh is used for so many different things, it comes in a vast variety of styles, materials, and quality. Choosing the wrong mesh can result in failure of the mesh to do the required job, or overpaying for a mesh that you didn’t really need. Whether you are seeking a wire mesh for your home, garden, farm, business, or architectural projects, there is a perfect wire mesh to meet your needs. 
 
