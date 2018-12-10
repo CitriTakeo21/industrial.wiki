@@ -1,4 +1,6 @@
-Designing the perfect outdoor kitchen creates an outdoor living space like nothing else. There are endless options and design and style to accommodate the needs of every homeowner who wants to make the addition. However, you must carefully consider all of the options, compare choices, and understand your needs if you want to make the best outdoor kitchen space possible. Use the information here to help you guide yourself to the kitchen of your dreams.
+[Designing the perfect outdoor kitchen](https://www.bigeasylandscaping.com/service/outdoor-kitchens/) creates an outdoor living space like nothing else. There are endless options and design and style to accommodate the needs of every homeowner who wants to make the addition. However, you must carefully consider all of the options, compare choices, and understand your needs if you want to make the best outdoor kitchen space possible. Use the information here to help you guide yourself to the kitchen of your dreams.
+
+![](https://www.saveur.com/sites/saveur.com/files/styles/1000_1x_/public/outdoor-grilling_2000x1500.jpg?itok=jXLY3Pbq)
 
 **Tip One: Grill Placement**
 
